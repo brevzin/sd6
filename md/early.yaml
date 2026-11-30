@@ -1,11 +1,71 @@
 references:
-  - id: P2642R6
-    citation-label: P2642R6
-    title: "Padded mdspan layouts"
+  - id: P0085R5
+    citation-label: P0085R5
+    title: "Oo... adding a coherent character sequence to begin octal-literals"
     author:
-      - family: Christian Trott, Mark Hoemmen, Damien Lebrun-Grandie, Nicolas Morales, Malte Förster, Jiaming Yuan
+      - family: Jolly Chen, Axel Naumann, Michael Jonker
     issued:
-      - year: 2024
-        month: 01
+      - year: 2026
+        month: 11
         day: 19
-    URL: https://wg21.link/p2642r6
+    URL: https://wg21.link/p0085r5
+  - id: P3216R6
+    citation-label: P3216R6
+    title: "views::slice"
+    author:
+      - family: Hewill Kang
+    issued:
+      - year: 2026
+        month: 11
+        day: 20
+    URL: https://wg21.link/p3216r6
+  - id: P3411R7
+    citation-label: P3411R7
+    title: "any_view"
+    author:
+      - family: Hui Xie, Louis Dionne, S. Levent Yilmaz, Patrick Roberts
+    issued:
+      - year: 2026
+        month: 11
+        day: 18
+    URL: https://wg21.link/p3411r7
+  - id: P3568R4
+    citation-label: P3568R4
+    title: "break label; and continue label;"
+    author:
+      - family: Jan Schultke
+    issued:
+      - year: 2026
+        month: 11
+        day: 20
+    URL: https://wg21.link/p3568r4
+  - id: P3642R8
+    citation-label: P3642R8
+    title: "Carry-less product: std::clmul"
+    author:
+      - family: Jan Schultke
+    issued:
+      - year: 2026
+        month: 11
+        day: 19
+    URL: https://wg21.link/p3642r8
+  - id: P3861R1
+    citation-label: P3861R1
+    title: "Pragmatic approach to standard structural types"
+    author:
+      - family: Corentin Jabot
+    issued:
+      - year: 2026
+        month: 11
+        day: 19
+    URL: https://wg21.link/p3861r1
+  - id: P4451R2
+    citation-label: P4451R2
+    title: "Early Adoption of an Always-Enforced Label"
+    author:
+      - family: Joshua Berne
+    issued:
+      - year: 2026
+        month: 11
+        day: 19
+    URL: https://wg21.link/p4451r2

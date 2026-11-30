@@ -29418,5 +29418,12 @@
     "SD6": "SG10 Feature Test Recommendations",
     "SD7": "Mailing Procedures and How to Write Papers",
     "SD8": "Standard Library Compatibility",
-    "SD9": "Library Evolution Policies"
+    "SD9": "Library Evolution Policies",
+    "P0085R5": "Oo... adding a coherent character sequence to begin octal-literals",
+    "P3216R6": "views::slice",
+    "P3411R7": "any_view",
+    "P3568R4": "break label; and continue label;",
+    "P3642R8": "Carry-less product: std::clmul",
+    "P3861R1": "Pragmatic approach to standard structural types",
+    "P4451R2": "Early Adoption of an Always-Enforced Label"
 }
