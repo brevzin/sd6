@@ -242,6 +242,8 @@ language:
   rows:
   - value: 202506
     papers: P2996R13 P3096R12 P3293R3 P3394R4
+  - value: 202603
+    papers: P3795R2
 - name: __cpp_impl_three_way_comparison
   rows:
   - value: 201711
@@ -401,6 +403,8 @@ language:
   rows:
   - value: 202502
     papers: P3074R7
+  - value: 202603
+    papers: P3726R2
 - name: __cpp_unicode_characters
   rows:
   - value: 200704
@@ -444,6 +448,13 @@ library:
   rows:
   - value: 201603
     papers: LWG2296
+- name: __cpp_lib_algorithm_default_value_type
+  header_list: algorithm ranges string deque list forward_list vector
+  rows:
+  - value: 202403
+    papers: P2248R8
+  - value: 202603
+    papers: P3787R2
 - name: __cpp_lib_algorithm_iterator_requirements
   header_list: algorithm memory numeric
   rows:
@@ -549,6 +560,8 @@ library:
     papers: P0019R8
   - value: 202411
     papers: P2835R7
+  - value: 202603
+    papers: P3936R1
 - name: __cpp_lib_atomic_shared_ptr
   header_list: memory
   rows:
@@ -688,6 +701,8 @@ library:
   rows:
   - value: 202506
     papers: P2781R9
+  - value: 202603
+    papers: P3978R3
 - name: __cpp_lib_constexpr_algorithms
   header_list: algorithm utility
   rows:
@@ -951,6 +966,8 @@ library:
   rows:
   - value: 202506
     papers: P2927R3 P3748R0
+  - value: 202603
+    papers: P3981R2
 - name: __cpp_lib_exchange_function
   header_list: utility
   rows:
@@ -1012,6 +1029,8 @@ library:
     papers: P2637R3
   - value: 202311
     papers: P2918R2
+  - value: 202603
+    papers: P3953R3
 - name: __cpp_lib_format_path
   header_list: filesystem
   rows:
@@ -1184,6 +1203,10 @@ library:
     papers: P0792R14
   - value: 202511
     papers: P3774R1
+  - value: 202603
+    papers: P3948R1
+  - value: 202604
+    papers: P3961R1
 - name: __cpp_lib_gcd_lcm
   header_list: numeric
   rows:
@@ -1357,6 +1380,8 @@ library:
   rows:
   - value: 202406
     papers: P0843R14
+  - value: 202603
+    papers: P3981R2
 - name: __cpp_lib_int_pow2
   header_list: bit
   rows:
@@ -1451,6 +1476,11 @@ library:
   rows:
   - value: 202011
     papers: P1048R1
+- name: __cpp_lib_is_structural
+  header_list: meta type_traits
+  rows:
+  - value: 202603
+    papers: P3856R8
 - name: __cpp_lib_is_sufficiently_aligned
   header_list: memory
   rows:
@@ -1471,6 +1501,8 @@ library:
   rows:
   - value: 202306
     papers: P2641R4
+  - value: 202603
+    papers: P3450R1
 - name: __cpp_lib_jthread
   header_list: stop_token thread
   rows:
@@ -1695,6 +1727,11 @@ library:
     papers: P2278R4
   - value: 202311
     papers: P2836R1
+- name: __cpp_lib_ranges_as_input
+  header_list: ranges
+  rows:
+  - value: 202502
+    papers: P3137R3 P3828R1
 - name: __cpp_lib_ranges_as_rvalue
   header_list: ranges
   rows:
@@ -1735,6 +1772,11 @@ library:
   rows:
   - value: 202302
     papers: P2164R9
+- name: __cpp_lib_ranges_filter
+  header_list: ranges
+  rows:
+  - value: 202603
+    papers: P3725R3
 - name: __cpp_lib_ranges_find_last
   header_list: algorithm
   rows:
@@ -1832,11 +1874,18 @@ library:
   rows:
   - value: 202506
     papers: P2996R13 P3096R12 P3293R3 P3394R4 P3560R2
+  - value: 202603
+    papers: P3795R2
 - name: __cpp_lib_remove_cvref
   header_list: type_traits
   rows:
   - value: 201711
     papers: P0550R2
+- name: __cpp_lib_replaceable_contract_violation_handler
+  header_list: contracts
+  rows:
+  - value: 202603
+    papers: P3886R0
 - name: __cpp_lib_result_of_sfinae
   header_list: type_traits functional
   rows:
@@ -1857,6 +1906,8 @@ library:
   rows:
   - value: 202311
     papers: P0543R3
+  - value: 202603
+    papers: P4052R0
 - name: __cpp_lib_scoped_lock
   header_list: mutex
   rows:
@@ -1914,6 +1965,8 @@ library:
     papers: P2876R3 P3480R6
   - value: 202511
     papers: P3922R1
+  - value: 202603
+    papers: P3690R1
 - name: __cpp_lib_simd_complex
   header_list: simd
   rows:
@@ -1980,6 +2033,11 @@ library:
   rows:
   - value: 202011
     papers: P0881R7
+- name: __cpp_lib_start_lifetime
+  header_list: memory
+  rows:
+  - value: 202603
+    papers: P3726R2
 - name: __cpp_lib_start_lifetime_as
   header_list: memory
   rows:
@@ -1995,6 +2053,16 @@ library:
   rows:
   - value: 202011
     papers: P0943R6
+- name: __cpp_lib_stdbit_h
+  header_list: stdbit.h
+  rows:
+  - value: 202603
+    papers: LWG4550
+- name: __cpp_lib_stdckdint_h
+  header_list: stdckdint.h
+  rows:
+  - value: 202603
+    papers: LWG4550
 - name: __cpp_lib_string_contains
   header_list: string string_view
   rows:
@@ -2037,6 +2105,8 @@ library:
     papers: P3355R1
   - value: 202511
     papers: P3663R3
+  - value: 202603
+    papers: P3982R2
 - name: __cpp_lib_syncbuf
   header_list: syncstream
   rows:

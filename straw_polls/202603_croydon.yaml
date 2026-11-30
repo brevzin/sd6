@@ -1,0 +1,94 @@
+value: 202603
+language:
+  # 9. Apply the changes in P3726R2 (Adjustments to Union Lifetime Rules) to the C++ Working Paper. This addresses ballot comment DE 087.
+  - update: __cpp_trivial_union
+    papers: P3726R2
+  # LWG 15. Apply the changes in P3795R2 (Miscellaneous Reflection Cleanup) to the C++ working paper.
+  - update: __cpp_impl_reflection
+    papers: P3795R2
+library:
+  # CWG 9. Apply the changes in P3726R2 (Adjustments to Union Lifetime Rules) to the C++ Working Paper. This addresses ballot comment DE 087.
+  - add: __cpp_lib_start_lifetime
+    papers: P3726R2
+    headers: memory
+  # 2. Apply the changes in P4146R0 (C++ Standard Library Immediate Issues to be moved in Croydon, Mar. 2026) to the C++ working paper.
+  #    LWG4550 Need new feature test macros for <stdckdint.h> and <stdbit.h>
+  - add: __cpp_lib_stdbit_h
+    papers: LWG4550
+    headers: stdbit.h
+  - add: __cpp_lib_stdckdint_h
+    papers: LWG4550
+    headers: stdckdint.h
+  # 3. Apply the changes in P3690R1 (Consistency fix: Make simd reductions SIMD-generic) to the C++ working paper.
+  - update: __cpp_lib_simd
+    papers: P3690R1
+  # 7. Apply the changes in P3886R0 (Wording for AT1-057) to the C++ working paper.
+  #    Defined to 202603L if the contract-violation handler is replaceable, and to 0 otherwise.
+  - add: __cpp_lib_replaceable_contract_violation_handler
+    papers: P3886R0
+    headers: contracts
+  # 8. Apply the changes in P3936R1 (Safer atomic_ref::address (FR-030-310)) to the C++ working paper and update the value of the __cpp_lib_atomic_ref macro.
+  - update: __cpp_lib_atomic_ref
+    papers: P3936R1
+  # 13. Accept as a Defect Report and apply the changes in P3725R3 (Filter View Extensions for Safer Use, Rev 3) to the C++ working paper.
+  - add: __cpp_lib_ranges_filter
+    papers: P3725R3
+    headers: ranges
+  # 14. Apply the changes in P3828R1 (Rename the to_input view to as_input) to the C++ working paper.
+  #     The draft keeps the old value (202502L) for the renamed macro.
+  #     MANUAL: delete __cpp_lib_ranges_to_input from macros.yaml (it never shipped in a standard).
+  - add: __cpp_lib_ranges_as_input
+    value: 202502
+    papers: [P3137R3, P3828R1]
+    headers: ranges
+  # 15. Apply the changes in P3795R2 (Miscellaneous Reflection Cleanup) to the C++ working paper.
+  - update: __cpp_lib_reflection
+    papers: P3795R2
+  # 16. Apply the changes in P3948R1 (constant_wrapper is the only tool needed for passing constant expressions via function arguments) to the C++ working paper.
+  - update: __cpp_lib_function_ref
+    papers: P3948R1
+  # 17. Apply the changes in P3978R3 (constant_wrapper should unwrap on call and subscript) to the C++ working paper.
+  #     MANUAL: this also moves the macro from <type_traits> to <utility>; update header_list (update only adds headers).
+  - update: __cpp_lib_constant_wrapper
+    papers: P3978R3
+    headers: utility
+  # 18. Apply the changes in P3961R1 (Less double indirection in function_ref) to the C++ working paper.
+  #     Second bump of function_ref at this meeting (after motion 16), so the editors used 202604L.
+  - update: __cpp_lib_function_ref
+    value: 202604
+    papers: P3961R1
+  # 19. Apply the changes in P3981R2 (Better return types in std::inplace_vector and std::exception_ptr_cast) to the C++ working paper.
+  - update: __cpp_lib_exception_ptr_cast
+    papers: P3981R2
+  - update: __cpp_lib_inplace_vector
+    papers: P3981R2
+  # 22. Apply the changes in P3450R1 (Extend std::is_within_lifetime) to the C++ working paper.
+  - update: __cpp_lib_is_within_lifetime
+    papers: P3450R1
+  # 23. Apply the changes in P3982R2 (Split strided_slice into extent_slice and range_slice for C++26) to the C++ working paper.
+  - update: __cpp_lib_submdspan
+    papers: P3982R2
+  # 24. Apply the changes in P4144R1 (Remove span's initializer_list constructor for C++26) to the C++ working paper.
+  #     MANUAL: delete __cpp_lib_span_initializer_list from macros.yaml (it never shipped in a standard).
+  # 26. Apply the changes in P3787R2 (Adjoints to "Enabling list-initialization for algorithms": uninitialized_fill) to the C++ working paper.
+  #     macros.yaml still has this under its old name, __cpp_lib_default_template_type_for_algorithm_values
+  #     (renamed in the draft in 2024), so re-add it under the current name with its original row.
+  #     MANUAL: delete the stale __cpp_lib_default_template_type_for_algorithm_values entry.
+  - add: __cpp_lib_algorithm_default_value_type
+    value: 202403
+    papers: P2248R8
+    headers: [algorithm, ranges, string, deque, list, forward_list, vector]
+  - update: __cpp_lib_algorithm_default_value_type
+    papers: P3787R2
+    headers: memory
+  # 31. Apply the changes in P3953R3 (Rename std::runtime_format) to the C++ working paper.
+  - update: __cpp_lib_format
+    papers: P3953R3
+  # 32. Apply the changes in P4052R0 (Renaming saturation arithmetic functions) to the C++ working paper.
+  - update: __cpp_lib_saturation_arithmetic
+    papers: P4052R0
+  # 34. Apply the changes in P3856R8 (New reflection metafunction - is_structural_type) to the C++ working paper.
+  #     The paper says "also in <meta> and <type_traits>"; the draft currently omits the headers.
+  - add: __cpp_lib_is_structural
+    papers: P3856R8
+    headers: [meta, type_traits]
