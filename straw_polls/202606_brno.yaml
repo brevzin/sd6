@@ -1,0 +1,104 @@
+value: 202606
+language:
+  # 3. Apply the changes in P2287R6 (Designated-initializers for Base Classes) to the C++ Working Paper.
+  - update: __cpp_designated_initializers
+    papers: P2287R6
+  # 10. Accept as a Defect Report and apply the changes in P3950R1 (return_value & return_void Are Not Mutually Exclusive) to the C++ Working Paper.
+  - update: __cpp_impl_coroutine
+    papers: P3950R1
+  # 11. Accept as a Defect Report and apply the changes in P3733R1 (More named universal character escapes) to the C++ Working Paper.
+  - update: __cpp_named_character_escapes
+    papers: P3733R1
+  # 15. Apply the changes in P3822R2 (Conditional noexcept specifiers in compound requirements) to the C++ Working Paper.
+  - update: __cpp_concepts
+    papers: P3822R2
+  # 16. Apply the changes in P3097R3 (Contracts for C++: Virtual functions) to the C++ Working Paper.
+  #     Adopted as 202606L, but renumbered to 202612L at Buzios (2026-11): P4451R2 went into the
+  #     C++26 DIS as 202611L, and the working paper needs a value greater than that.
+  - update: __cpp_contracts
+    value: 202612
+    papers: P3097R3
+  # 17. Accept as a Defect Report and apply the changes in P4101R1 (Consteval-only Values for C++26) to the C++ Working Paper.
+  - update: __cpp_consteval
+    papers: P4101R1
+  # 19. Apply the changes in P3670R4 (Pack Indexing for Template Names) to the C++ Working Paper.
+  - update: __cpp_pack_indexing
+    papers: P3670R4
+  # 20. Apply the changes in P3540R3 (#embed offset parameter) to the C++ Working Paper.
+  #     macros.yaml never had this macro (P1967R14, Hagenberg 2025), so add the original row first.
+  - add: __cpp_pp_embed
+    value: 202502
+    papers: P1967R14
+  - update: __cpp_pp_embed
+    papers: P3540R3
+library:
+  # 1. Apply the changes in P4258R0 (C++ Standard Library Ready Issues to be moved in Brno, Jun. 2026) to the C++ working paper.
+  #    LWG4567 Feature test macro value for apply_result, is_applicable
+  #      202506L for P1317R2 (Sofia), also in <tuple>, <type_traits>. (macros.yaml was missing this row.)
+  #      202603L for the corresponding parts of P3795R2 (Croydon), also in <meta>
+  - update: __cpp_lib_apply
+    value: 202506
+    papers: [P1317R2, LWG4567]
+    headers: type_traits
+  - update: __cpp_lib_apply
+    value: 202603
+    papers: [P3795R2, LWG4567]
+    headers: meta
+  #    LWG4531 Should there be a feature-test macro update for constexpr std::to_(w)string?
+  #      Bumped to 202511L, for P3391R2 (Kona 2025).
+  - update: __cpp_lib_constexpr_string
+    value: 202511
+    papers: [P3391R2, LWG4531]
+  # 2. Apply the changes in P3319R6 (Add an iota object for simd (and more)) to the C++ working paper.
+  - update: __cpp_lib_simd
+    papers: P3319R6
+  # 3. Apply the changes in P3798R1 (The unexpected in std::expected) to the C++ working paper.
+  - update: __cpp_lib_expected
+    papers: P3798R1
+  # 4. Apply the changes in P3052R2 (view_interface::at()) to the C++ working paper.
+  - add: __cpp_lib_view_interface
+    papers: P3052R2
+    headers: ranges
+  # 5. Apply the changes in P4206R0 (Revert string support in std::constant_wrapper) to the C++ working paper.
+  - update: __cpp_lib_constant_wrapper
+    papers: P4206R0
+  # 6. Apply the changes in P3395R6 (Fix encoding issues and add a formatter for std::error_code) to the C++ working paper.
+  #    No macro here; LWG4605 (Buzios) later adds __cpp_lib_format_error_code = 202606L for this paper.
+  # 7. Apply the changes in P3505R4 (Fix the default floating-point representation in std::format) to the C++ working paper.
+  - update: __cpp_lib_to_chars
+    papers: P3505R4
+  # 9. Apply the changes in P3428R4 (Hazard Pointer Batches) to the C++ working paper.
+  - update: __cpp_lib_hazard_pointer
+    papers: P3428R4
+  # 11. Apply the changes in P3793R2 (Better shifting) to the C++ working paper.
+  - update: __cpp_lib_bitops
+    papers: P3793R2
+  - add: __cpp_lib_simd_bitops
+    papers: P3793R2
+    headers: simd
+  # 12. Apply the changes in P3242R4 (Copy and fill for mdspan) to the C++ working paper.
+  - add: __cpp_lib_mdspan_copy
+    papers: P3242R4
+    headers: mdspan
+  # 14. Apply the changes in P3104R6 (Bit permutations) to the C++ working paper.
+  #     Second bump of bitops at this meeting (after motion 11), so the editors used 202607L.
+  - update: __cpp_lib_bitops
+    value: 202607
+    papers: P3104R6
+  # 15. Apply the changes in P3772R2 (std::simd overloads for bit permutations) to the C++ working paper.
+  - update: __cpp_lib_simd_bitops
+    value: 202607
+    papers: P3772R2
+  # 16. Apply the changes in P3091R6 (Better Lookups for map, unordered_map, and flat_map) to the C++ working paper.
+  #     The paper says "also in <map>, <unordered_map>, <flat_map>"; the draft currently omits the headers.
+  - add: __cpp_lib_map_lookup
+    papers: P3091R6
+    headers: [map, unordered_map, flat_map]
+  # 17. Apply the changes in P3125R6 (constexpr pointer tagging) to the C++ working paper.
+  - add: __cpp_lib_pointer_tag_pair
+    papers: P3125R6
+    headers: memory
+  # 18. Apply the changes in P2019R9 (Thread attributes) to the C++ working paper.
+  - add: __cpp_lib_thread_attributes
+    papers: P2019R9
+    headers: thread

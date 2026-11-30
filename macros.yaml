@@ -98,6 +98,8 @@ language:
     papers: P1452R2
   - value: 202002
     papers: P0848R3
+  - value: 202606
+    papers: P3822R2
 - name: __cpp_conditional_explicit
   rows:
   - value: 201806
@@ -108,6 +110,8 @@ language:
     papers: P1073R3
   - value: 202211
     papers: P2564R3
+  - value: 202606
+    papers: P4101R1
 - name: __cpp_constexpr
   rows:
   - value: 200704
@@ -158,6 +162,8 @@ language:
   rows:
   - value: 202502
     papers: P2900R14
+  - value: 202612
+    papers: P3097R3
 - name: __cpp_decltype
   rows:
   - value: 200707
@@ -186,6 +192,8 @@ language:
   rows:
   - value: 201707
     papers: P0329R4
+  - value: 202606
+    papers: P2287R6
 - name: __cpp_enumerator_attributes
   rows:
   - value: 201411
@@ -234,6 +242,8 @@ language:
   rows:
   - value: 201902
     papers: P0912R5 LWG3393
+  - value: 202606
+    papers: P3950R1
 - name: __cpp_impl_destroying_delete
   rows:
   - value: 201806
@@ -294,6 +304,8 @@ language:
   rows:
   - value: 202207
     papers: P2071R2
+  - value: 202606
+    papers: P3733R1
 - name: __cpp_namespace_attributes
   rows:
   - value: 201411
@@ -327,10 +339,18 @@ language:
   rows:
   - value: 202311
     papers: P2662R3
+  - value: 202606
+    papers: P3670R4
 - name: __cpp_placeholder_variables
   rows:
   - value: 202306
     papers: P2169R4
+- name: __cpp_pp_embed
+  rows:
+  - value: 202502
+    papers: P1967R14
+  - value: 202606
+    papers: P3540R3
 - name: __cpp_range_based_for
   rows:
   - value: 200907
@@ -490,6 +510,10 @@ library:
   rows:
   - value: 201603
     papers: P0220R1
+  - value: 202506
+    papers: P1317R2 LWG4567
+  - value: 202603
+    papers: P3795R2 LWG4567
 - name: __cpp_lib_array_constexpr
   header_list: iterator array
   rows:
@@ -610,6 +634,10 @@ library:
   rows:
   - value: 201907
     papers: P0553R4
+  - value: 202606
+    papers: P3793R2
+  - value: 202607
+    papers: P3104R6
 - name: __cpp_lib_bitset
   header_list: bitset
   rows:
@@ -703,6 +731,8 @@ library:
     papers: P2781R9
   - value: 202603
     papers: P3978R3
+  - value: 202606
+    papers: P4206R0
 - name: __cpp_lib_constexpr_algorithms
   header_list: algorithm utility
   rows:
@@ -848,6 +878,8 @@ library:
     papers: P1032R1
   - value: 201907
     papers: P0980R1
+  - value: 202511
+    papers: P3391R2 LWG4531
 - name: __cpp_lib_constexpr_string_view
   header_list: string_view
   rows:
@@ -987,6 +1019,8 @@ library:
     papers: P0323R12
   - value: 202211
     papers: P2505R5
+  - value: 202606
+    papers: P3798R1
 - name: __cpp_lib_filesystem
   header_list: filesystem
   rows:
@@ -1350,6 +1384,8 @@ library:
   rows:
   - value: 202306
     papers: P2530R3
+  - value: 202606
+    papers: P3428R4
 - name: __cpp_lib_hive
   header_list: hive
   rows:
@@ -1554,6 +1590,11 @@ library:
   rows:
   - value: 201304
     papers: N3656
+- name: __cpp_lib_map_lookup
+  header_list: map unordered_map flat_map
+  rows:
+  - value: 202606
+    papers: P3091R6
 - name: __cpp_lib_map_try_emplace
   header_list: map
   rows:
@@ -1576,6 +1617,11 @@ library:
     papers: P0009R18 P2599R2 P2604R0 P2613R1
   - value: 202406
     papers: P2389R2
+- name: __cpp_lib_mdspan_copy
+  header_list: mdspan
+  rows:
+  - value: 202606
+    papers: P3242R4
 - name: __cpp_lib_memory_resource
   header_list: memory_resource
   rows:
@@ -1673,6 +1719,11 @@ library:
   rows:
   - value: 202406
     papers: P2075R6
+- name: __cpp_lib_pointer_tag_pair
+  header_list: memory
+  rows:
+  - value: 202606
+    papers: P3125R6
 - name: __cpp_lib_polymorphic
   header_list: memory
   rows:
@@ -1967,6 +2018,15 @@ library:
     papers: P3922R1
   - value: 202603
     papers: P3690R1
+  - value: 202606
+    papers: P3319R6
+- name: __cpp_lib_simd_bitops
+  header_list: simd
+  rows:
+  - value: 202606
+    papers: P3793R2
+  - value: 202607
+    papers: P3772R2
 - name: __cpp_lib_simd_complex
   header_list: simd
   rows:
@@ -2124,6 +2184,11 @@ library:
   rows:
   - value: 202306
     papers: P1885R12
+- name: __cpp_lib_thread_attributes
+  header_list: thread
+  rows:
+  - value: 202606
+    papers: P2019R9
 - name: __cpp_lib_three_way_comparison
   header_list: compare
   rows:
@@ -2148,6 +2213,8 @@ library:
     papers: P0067R5 P0682R1 LWG3137
   - value: 202306
     papers: P2497R0
+  - value: 202606
+    papers: P3505R4
 - name: __cpp_lib_to_string
   header_list: string
   rows:
@@ -2238,6 +2305,11 @@ library:
     papers: P2231R1
   - value: 202306
     papers: P2637R3
+- name: __cpp_lib_view_interface
+  header_list: ranges
+  rows:
+  - value: 202606
+    papers: P3052R2
 - name: __cpp_lib_void_t
   header_list: type_traits
   rows:
