@@ -1,0 +1,54 @@
+value: 202611
+# As of draft origin/main b43bf1d2, only CWG motions 1-6 have been applied. The values for the
+# remaining motions come from the papers ("date of adoption") and could change if the editors
+# have to disambiguate.
+language:
+  # CWG C++26 DIS 3. Apply the changes in P4451R2 (Early Adoption of an Always-Enforced Label) to the C++26 DIS and the C++ Working Paper.
+  #     (P3097R3 from Brno is renumbered to 202612L; see 202606_brno.yaml.)
+  - update: __cpp_contracts
+    papers: P4451R2
+  # CWG C++29 6. Apply the changes in P0085R5 (Oo... adding a coherent character sequence to begin octal-literals) to the C++ Working Paper.
+  - add: __cpp_0o_octals
+    papers: P0085R5
+  # CWG C++29 10. Apply the changes in P3568R4 (break label; and continue label;) to the C++ Working Paper.
+  - add: __cpp_break_label
+    papers: P3568R4
+library:
+  # CWG C++26 DIS 3. P4451R2 (Early Adoption of an Always-Enforced Label)
+  - update: __cpp_lib_contracts
+    papers: P4451R2
+  # LWG C++26 DIS 2. Apply the changes in P3861R1 (Pragmatic approach to standard structural types) to the C++26 DIS and the C++ working paper.
+  - add: __cpp_lib_structural_types
+    papers: P3861R1
+    headers: [string_view, span, tuple, variant, optional]
+  # LWG C++29 3. Apply the changes in P4485R0 (C++ Standard Library Issues to be moved in Buzios, Nov. 2026) to the C++ working paper.
+  #    LWG3889 std::(ranges::)destroy_at should destroy array elements in the decreasing index order
+  - add: __cpp_lib_destroy_at
+    papers: LWG3889
+    headers: memory
+  #    LWG4605 Feature test macro for error_code formatting (the value 202606L is fixed by the issue, for P3395R6 at Brno)
+  - add: __cpp_lib_format_error_code
+    value: 202606
+    papers: [P3395R6, LWG4605]
+    headers: system_error
+  # LWG C++29 4. Apply the changes in P3427R9 (Hazard Pointer Synchronous Reclamation) to the C++ working paper.
+  - update: __cpp_lib_hazard_pointer
+    papers: P3427R9
+  # LWG C++29 5. Apply the changes in P3411R7 (any_view) to the C++ working paper.
+  - add: __cpp_lib_any_view
+    papers: P3411R7
+    headers: ranges
+  # LWG C++29 7. Apply the changes in P3216R6 (views::slice) to the C++ working paper.
+  - add: __cpp_lib_ranges_slice
+    papers: P3216R6
+    headers: ranges
+  # LWG C++29 8. Apply the changes in P4189R0 (get()ing the pointer from optional) to the C++ working paper.
+  - update: __cpp_lib_optional
+    papers: P4189R0
+  # LWG C++29 9. Apply the changes in P3642R8 (Carry-less product: std::clmul) to the C++ working paper.
+  - add: __cpp_lib_clmul
+    papers: P3642R8
+    headers: numeric
+  - add: __cpp_lib_simd_clmul
+    papers: P3642R8
+    headers: simd

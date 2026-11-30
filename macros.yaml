@@ -46,6 +46,10 @@ language:
   rows:
   - value: 202403
     papers: P2573R2
+- name: __cpp_0o_octals
+  rows:
+  - value: 202611
+    papers: P0085R5
 - name: __cpp_aggregate_bases
   rows:
   - value: 201603
@@ -78,6 +82,10 @@ language:
   rows:
   - value: 201304
     papers: N3472
+- name: __cpp_break_label
+  rows:
+  - value: 202611
+    papers: P3568R4
 - name: __cpp_capture_star_this
   rows:
   - value: 201603
@@ -162,6 +170,8 @@ language:
   rows:
   - value: 202502
     papers: P2900R14
+  - value: 202611
+    papers: P4451R2
   - value: 202612
     papers: P3097R3
 - name: __cpp_decltype
@@ -505,6 +515,11 @@ library:
     papers: P0220R1
   - value: 201606
     papers: P0032R3
+- name: __cpp_lib_any_view
+  header_list: ranges
+  rows:
+  - value: 202611
+    papers: P3411R7
 - name: __cpp_lib_apply
   header_list: tuple
   rows:
@@ -698,6 +713,11 @@ library:
   rows:
   - value: 201603
     papers: P0025R0
+- name: __cpp_lib_clmul
+  header_list: numeric
+  rows:
+  - value: 202611
+    papers: P3642R8
 - name: __cpp_lib_common_reference
   header_list: type_traits
   rows:
@@ -935,6 +955,8 @@ library:
   rows:
   - value: 202502
     papers: P2900R14
+  - value: 202611
+    papers: P4451R2
 - name: __cpp_lib_copyable_function
   header_list: functional
   rows:
@@ -971,6 +993,11 @@ library:
   rows:
   - value: 202506
     papers: P3491R3
+- name: __cpp_lib_destroy_at
+  header_list: memory
+  rows:
+  - value: 202611
+    papers: LWG3889
 - name: __cpp_lib_destroying_delete
   header_list: new
   rows:
@@ -1065,6 +1092,11 @@ library:
     papers: P2918R2
   - value: 202603
     papers: P3953R3
+- name: __cpp_lib_format_error_code
+  header_list: system_error
+  rows:
+  - value: 202606
+    papers: P3395R6 LWG4605
 - name: __cpp_lib_format_path
   header_list: filesystem
   rows:
@@ -1386,6 +1418,8 @@ library:
     papers: P2530R3
   - value: 202606
     papers: P3428R4
+  - value: 202611
+    papers: P3427R9
 - name: __cpp_lib_hive
   header_list: hive
   rows:
@@ -1690,6 +1724,8 @@ library:
     papers: P0798R8 LWG3621
   - value: 202506
     papers: P2988R12
+  - value: 202611
+    papers: P4189R0
 - name: __cpp_lib_optional_range_support
   header_list: optional
   rows:
@@ -1863,6 +1899,11 @@ library:
   rows:
   - value: 202502
     papers: P2846R6
+- name: __cpp_lib_ranges_slice
+  header_list: ranges
+  rows:
+  - value: 202611
+    papers: P3216R6
 - name: __cpp_lib_ranges_slide
   header_list: ranges
   rows:
@@ -2027,6 +2068,11 @@ library:
     papers: P3793R2
   - value: 202607
     papers: P3772R2
+- name: __cpp_lib_simd_clmul
+  header_list: simd
+  rows:
+  - value: 202611
+    papers: P3642R8
 - name: __cpp_lib_simd_complex
   header_list: simd
   rows:
@@ -2154,6 +2200,11 @@ library:
     papers: P0858R0 LWG3257
   - value: 202403
     papers: P2591R5
+- name: __cpp_lib_structural_types
+  header_list: string_view span tuple variant optional
+  rows:
+  - value: 202611
+    papers: P3861R1
 - name: __cpp_lib_submdspan
   header_list: mdspan
   rows:
