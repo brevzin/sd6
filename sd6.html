@@ -600,6 +600,8 @@ Macros<span></span></a></li>
 Macros<span></span></a></li>
 <li><a href="#library-feature-test-macros" id="toc-library-feature-test-macros"><span class="toc-section-number">4.3</span> Library Feature-Test
 Macros<span></span></a></li>
+<li><a href="#cplusplus" id="toc-cplusplus"><span class="toc-section-number">4.4</span>
+<code class="sourceCode cpp"><span class="ot">__cplusplus</span></code><span></span></a></li>
 </ul></li>
 <li><a href="#bibliography" id="toc-bibliography"><span class="toc-section-number">5</span> References<span></span></a></li>
 </ul>
@@ -8765,6 +8767,93 @@ for optional/variant
 <td>
 <span class="citation" data-cites="N3911">[<a href="https://wg21.link/n3911" role="doc-biblioref">N3911</a>]</span>
 TransformationTrait Alias <code class="sourceCode cpp">void_t</code>
+</td>
+</tr>
+</table>
+<h2 data-number="4.4" id="cplusplus"><span class="header-section-number">4.4</span>
+<code class="sourceCode cpp"><span class="ot">__cplusplus</span></code><a href="#cplusplus" class="self-link"></a></h2>
+<p><code class="sourceCode cpp"><span class="ot">__cplusplus</span></code>
+isn’t a feature-test macro per se, but we’re including it in this
+document for informative purposes. Note that while the value of this
+macro can be useful in avoiding extension warnings, no guarantee is made
+about the value of
+<code class="sourceCode cpp"><span class="ot">__cplusplus</span></code>
+as compared to the value of any particular feature-test macro adopted
+during the same standard release (e.g. <span class="citation" data-cites="P2216R3">[<a href="https://wg21.link/p2216r3" role="doc-biblioref">P2216R3</a>]</span> was adopted as a DR against
+C++20, a value of <code class="sourceCode cpp"><span class="dv">202106</span><span class="bu">L</span></code>
+for <code class="sourceCode cpp">__cpp_lib_format</code> is still
+included in C++20).</p>
+<table>
+<tr>
+<th>
+Standard
+</th>
+<th>
+<code class="sourceCode cpp"><span class="ot">__cplusplus</span></code>
+</th>
+</tr>
+<tr>
+<td>
+C++98
+</td>
+<td>
+<code class="sourceCode cpp"><span class="dv">199711</span><span class="bu">L</span></code>
+</td>
+</tr>
+<tr>
+<td>
+C++03
+</td>
+<td>
+<code class="sourceCode cpp"><span class="dv">199711</span><span class="bu">L</span></code>
+</td>
+</tr>
+<tr>
+<td>
+C++11
+</td>
+<td>
+<code class="sourceCode cpp"><span class="dv">201103</span><span class="bu">L</span></code>
+</td>
+</tr>
+<tr>
+<td>
+C++14
+</td>
+<td>
+<code class="sourceCode cpp"><span class="dv">201402</span><span class="bu">L</span></code>
+</td>
+</tr>
+<tr>
+<td>
+C++17
+</td>
+<td>
+<code class="sourceCode cpp"><span class="dv">201703</span><span class="bu">L</span></code>
+</td>
+</tr>
+<tr>
+<td>
+C++20
+</td>
+<td>
+<code class="sourceCode cpp"><span class="dv">202002</span><span class="bu">L</span></code>
+</td>
+</tr>
+<tr>
+<td>
+C++23
+</td>
+<td>
+<code class="sourceCode cpp"><span class="dv">202302</span><span class="bu">L</span></code>
+</td>
+</tr>
+<tr>
+<td>
+C++26
+</td>
+<td>
+<code class="sourceCode cpp"><span class="dv">202611</span><span class="bu">L</span></code>
 </td>
 </tr>
 </table>

@@ -576,3 +576,25 @@ All of the following macros are defined after inclusion of the header
 `<version>` or one of the corresponding headers specified below.
 
 {{ make_table(lib_macros, False, True) }}
+
+## `__cplusplus`
+
+`__cplusplus` isn't a feature-test macro per se, but we're including it in this
+document for informative purposes. Note that while the value of this macro can
+be useful in avoiding extension warnings, no guarantee is made about the value
+of `__cplusplus` as compared to the value of any particular feature-test macro
+adopted during the same standard release (e.g. [@P2216R3] was adopted as a DR
+against C++20, a value of `202106L` for `__cpp_lib_format` is still included in
+C++20).
+
+<table>
+<tr><th>Standard</th><th>`__cplusplus`</th></tr>
+<tr><td>C++98</td><td>`199711L`</td></tr>
+<tr><td>C++03</td><td>`199711L`</td></tr>
+<tr><td>C++11</td><td>`201103L`</td></tr>
+<tr><td>C++14</td><td>`201402L`</td></tr>
+<tr><td>C++17</td><td>`201703L`</td></tr>
+<tr><td>C++20</td><td>`202002L`</td></tr>
+<tr><td>C++23</td><td>`202302L`</td></tr>
+<tr><td>C++26</td><td>`202611L`</td></tr>
+</table>
