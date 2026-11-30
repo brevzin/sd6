@@ -745,7 +745,7 @@ library:
   - value: 202207
     papers: P2404R3
 - name: __cpp_lib_constant_wrapper
-  header_list: type_traits
+  header_list: utility
   rows:
   - value: 202506
     papers: P2781R9
@@ -988,6 +988,7 @@ library:
   rows:
   - value: 202403
     papers: P2248R8
+    removed: true
 - name: __cpp_lib_define_static
   header_list: meta
   rows:
@@ -1278,7 +1279,7 @@ library:
   rows:
   - value: 201606
     papers: P0295R0
-- name: __cpp_lib_generate_random
+- name: __cpp_lib_ranges_generate_random
   header_list: random
   rows:
   - value: 202403
@@ -1929,6 +1930,7 @@ library:
   rows:
   - value: 202502
     papers: P3137R3
+    removed: true
 - name: __cpp_lib_ranges_zip
   header_list: ranges tuple utility
   rows:
@@ -2119,6 +2121,7 @@ library:
   rows:
   - value: 202311
     papers: P2447R6
+    removed: true
 - name: __cpp_lib_spanstream
   header_list: spanstream
   rows:
